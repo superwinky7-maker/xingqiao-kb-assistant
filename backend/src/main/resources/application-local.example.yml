@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    username: root
+    password: 请填写你的MySQL密码
+
+dify:
+  api-key: 请填写你的DifyAPI密钥

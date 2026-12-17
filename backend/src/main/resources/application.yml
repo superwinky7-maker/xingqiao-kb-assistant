@@ -1,0 +1,27 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  application:
+    name: xingqiao-kb-assistant
+  profiles:
+    active: local
+  datasource:
+    url: jdbc:mysql://localhost:3306/xingqiao_kb?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password:
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+dify:
+  endpoint: http://127.0.0.1/v1
+  api-key:
+  user-id: xingqiao-demo-user

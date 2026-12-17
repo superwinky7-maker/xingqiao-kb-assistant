@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Microsoft YaHei", Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.app-layout {
+  height: 100vh;
+}
+
+.app-aside {
+  background: #1f2d3d;
+  color: #fff;
+}
+
+.brand {
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 1px solid #2c3e50;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e4e7ed;
+}
+
+.header-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-label {
+  font-size: 14px;
+  color: #606266;
+}
+
+.app-main {
+  padding: 20px;
+}
+
+.page-box {
+  max-width: 1100px;
+  margin: 0 auto;
+}
